@@ -1,0 +1,1067 @@
+{
+ "totalCount": 41,
+ "studies": [
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07797335",
+     "briefTitle": "AMBITION 7: A Research Study Investigating How Well Zenagamtide Lowers Blood Sugar and Body Weight Compared to Insulin Glargine in People With Type 2 Diabetes and Increased Risk of Diseases That Affect the Heart and Blood Vessels Treated With 1-3 Other Diabetes Medications",
+     "acronym": "AMBITION 7"
+    },
+    "statusModule": {
+     "overallStatus": "RECRUITING",
+     "startDateStruct": {
+      "date": "2026-08-24"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2028-07-31"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2026-09-01"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Novo Nordisk A/S"
+     }
+    },
+    "descriptionModule": {
+     "briefSummary": "This study is being conducted to find out how well zenagamtide works and how safe it is compared to insulin glargine in participants with type 2 diabetes who are at higher risk of heart and blood vessel problems and are already taking 1 to 3 diabetes medications. There are 2 study treatments in this study taken as injections under the skin once a week. Participants will either get zenagamtide, (the treatment being tested) or insulin glargine (a comparator) and which treatment participants get is decided by chance."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Type 2 Diabetes",
+      "Cardiovascular Risk"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 1778
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "Zenagamtide"
+      },
+      {
+       "type": "DRUG",
+       "name": "Insulin glargine U-100"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "45 Years"
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "facility": "Elevate Clinical Research",
+       "status": "RECRUITING",
+       "city": "Gurnee",
+       "state": "Illinois",
+       "zip": "60031",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 42.3703,
+        "lon": -87.90202
+       }
+      },
+      {
+       "facility": "Chicago Medical Research LLC",
+       "status": "RECRUITING",
+       "city": "Hazel Crest",
+       "state": "Illinois",
+       "zip": "60429",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 41.5717,
+        "lon": -87.69449
+       }
+      },
+      {
+       "facility": "Genesis Orthopedics & Sports Medicine",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Oak Brook",
+       "state": "Illinois",
+       "zip": "60523",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 41.83281,
+        "lon": -87.92895
+       }
+      },
+      {
+       "facility": "Methodist Medical Center of Illinois",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Peoria",
+       "state": "Illinois",
+       "zip": "61636",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 40.69365,
+        "lon": -89.58899
+       }
+      },
+      {
+       "facility": "American Health Network of IN LLC_Franklin",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Franklin",
+       "state": "Indiana",
+       "zip": "46131",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 39.48061,
+        "lon": -86.05499
+       }
+      },
+      {
+       "facility": "American Health Network of Indiana, LLC_Greenfield",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Greenfield",
+       "state": "Indiana",
+       "zip": "46140",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 39.78504,
+        "lon": -85.76942
+       }
+      },
+      {
+       "facility": "American Health Network of IN LLC",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Muncie",
+       "state": "Indiana",
+       "zip": "47304",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 40.19338,
+        "lon": -85.38636
+       }
+      },
+      {
+       "facility": "University of Iowa Prev Inter Ctr",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Iowa City",
+       "state": "Iowa",
+       "zip": "52772",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 41.66113,
+        "lon": -91.53017
+       }
+      },
+      {
+       "facility": "Trinity Health Michigan Heart",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Ypsilanti",
+       "state": "Michigan",
+       "zip": "48197",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 42.24115,
+        "lon": -83.61299
+       }
+      },
+      {
+       "facility": "Advanced Med Res Maumee",
+       "status": "RECRUITING",
+       "city": "Maumee",
+       "state": "Ohio",
+       "zip": "43537",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 41.56283,
+        "lon": -83.65382
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07064473",
+     "briefTitle": "EASi-PROTKT™ - A Study to Test Vicadrostat (BI 690517) Taken Together With Empagliflozin in People With Type 2 Diabetes, High Blood Pressure, and Cardiovascular Disease"
+    },
+    "statusModule": {
+     "overallStatus": "RECRUITING",
+     "startDateStruct": {
+      "date": "2025-07-22"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2029-12-14"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2026-11-27"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Boehringer Ingelheim"
+     }
+    },
+    "descriptionModule": {
+     "briefSummary": "This study is open to adults with type 2 diabetes, high blood pressure, and cardiovascular disease. People can join the study if they have these conditions and do not have a history of heart failure. The purpose of this study is to find out if a medicine called vicadrostat, when taken with empagliflozin, helps reduce cardiovascular risk in people with these conditions. The study will compare this combination to a placebo version of vicadrostat with empagliflozin.\n\nParticipants are put into 2 groups randomly, which means by chance. One group takes vicadrostat and empagliflozin tablets, and the other group takes placebo tablets with empagliflozin. Placebo tablets look like vicadrostat tablets but do not contain any medicine.\n\nParticipants take a tablet once per day for 2 and a half years and up to 4 years and 3 months. All participants also continue their medication for type 2 diabetes, high blood pressure, and cardiovascular disease. Participants have an equal chance of receiving the study medicine or placebo.\n\nParticipants are in the study for up to 4 years and 3 months. During this time, they visit the study site regularly. During these visits, doctors collect information about participants' health and take blood samples. The doctors document when participants experience cardiovascular events. The doctors also regularly check participants' health and take note of any unwanted effects."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Diabetes Mellitus, Type 2",
+      "Hypertension",
+      "Cardiovascular Diseases"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 11800
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "Vicadrostat"
+      },
+      {
+       "type": "DRUG",
+       "name": "Empagliflozin"
+      },
+      {
+       "type": "DRUG",
+       "name": "Placebo matching Vicadrostat"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years"
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "facility": "Cedar Crosse Research Center",
+       "status": "RECRUITING",
+       "city": "Chicago",
+       "state": "Illinois",
+       "zip": "60607",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 41.85003,
+        "lon": -87.65005
+       }
+      },
+      {
+       "facility": "Walgreens - Chicago - Site 162",
+       "status": "COMPLETED",
+       "city": "Chicago",
+       "state": "Illinois",
+       "zip": "60615",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 41.85003,
+        "lon": -87.65005
+       }
+      },
+      {
+       "facility": "Accellacare of Duly - Lombard",
+       "status": "RECRUITING",
+       "city": "Lombard",
+       "state": "Illinois",
+       "zip": "60148",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 41.88003,
+        "lon": -88.00784
+       }
+      },
+      {
+       "facility": "Accellacare of Duly",
+       "status": "RECRUITING",
+       "city": "Oak Lawn",
+       "state": "Illinois",
+       "zip": "60453",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 41.71087,
+        "lon": -87.75811
+       }
+      },
+      {
+       "facility": "American Health Network - Avon",
+       "status": "RECRUITING",
+       "city": "Avon",
+       "state": "Indiana",
+       "zip": "46123",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 39.76282,
+        "lon": -86.39972
+       }
+      },
+      {
+       "facility": "Midwest Cardiovascular Research and Education Foundation",
+       "status": "RECRUITING",
+       "city": "Elkhart",
+       "state": "Indiana",
+       "zip": "46514",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 41.68199,
+        "lon": -85.97667
+       }
+      },
+      {
+       "facility": "American Health Network - Greenfield",
+       "status": "RECRUITING",
+       "city": "Greenfield",
+       "state": "Indiana",
+       "zip": "46140",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 39.78504,
+        "lon": -85.76942
+       }
+      },
+      {
+       "facility": "American Health Network - Muncie",
+       "status": "RECRUITING",
+       "city": "Muncie",
+       "state": "Indiana",
+       "zip": "47304",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 40.19338,
+        "lon": -85.38636
+       }
+      },
+      {
+       "facility": "Clinical Investigation Specialists, Inc.-Kenosha-69111",
+       "status": "RECRUITING",
+       "city": "Kenosha",
+       "state": "Wisconsin",
+       "zip": "53144",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 42.58474,
+        "lon": -87.82119
+       }
+      },
+      {
+       "facility": "Allegiance Research Specialists",
+       "status": "RECRUITING",
+       "city": "Wauwatosa",
+       "state": "Wisconsin",
+       "zip": "53226",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 43.04946,
+        "lon": -88.00759
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT06964087",
+     "briefTitle": "Pharmacokinetic and Early Efficacy of OPT101 in Patients With Type 1 Diabetes Mellitus"
+    },
+    "statusModule": {
+     "overallStatus": "RECRUITING",
+     "startDateStruct": {
+      "date": "2026-04-23"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2027-05-31"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2026-11-16"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Op-T LLC"
+     }
+    },
+    "descriptionModule": {
+     "briefSummary": "This study will examine the safety of three times weekly SC injections of OPT101 at each of three dose levels over two weeks as well as one year of treatment with SC OPT101 or placebo to match at a single dose level."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Type I Diabetes"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE2"
+     ],
+     "enrollmentInfo": {
+      "count": 72
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "OPT101"
+      },
+      {
+       "type": "OTHER",
+       "name": "OPT101 Placebo to Match (PTM)"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "maximumAge": "50 Years"
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "facility": "University of Alabama at Birmingham - Department of Medicina",
+       "status": "RECRUITING",
+       "city": "Birmingham",
+       "state": "Alabama",
+       "zip": "35294",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 33.52066,
+        "lon": -86.80249
+       }
+      },
+      {
+       "facility": "Diablo Clinical Research Center",
+       "status": "RECRUITING",
+       "city": "Walnut Creek",
+       "state": "California",
+       "zip": "94598",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 37.90631,
+        "lon": -122.06496
+       }
+      },
+      {
+       "facility": "Barbara Davis Center - University of Colorado Anschuttz Medical Campus",
+       "status": "RECRUITING",
+       "city": "Aurora",
+       "state": "Colorado",
+       "zip": "80045",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 39.72943,
+        "lon": -104.83192
+       }
+      },
+      {
+       "facility": "University of Chicago Medical Center",
+       "status": "RECRUITING",
+       "city": "Chicago",
+       "state": "Illinois",
+       "zip": "60637",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 41.85003,
+        "lon": -87.65005
+       }
+      },
+      {
+       "facility": "Rainier Clinical Research Center",
+       "status": "RECRUITING",
+       "city": "Renton",
+       "state": "Washington",
+       "zip": "98057",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 47.48288,
+        "lon": -122.21707
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07662109",
+     "briefTitle": "A Phase III Study to Investigate the Efficacy and Safety of the Combination of Elecoglipron and Dapagliflozin in Adults With Type 2 Diabetes Mellitus",
+     "acronym": "Eluminate-5"
+    },
+    "statusModule": {
+     "overallStatus": "RECRUITING",
+     "startDateStruct": {
+      "date": "2026-07-06"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2028-07-05"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2026-10-30"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "AstraZeneca"
+     }
+    },
+    "descriptionModule": {
+     "briefSummary": "The purpose of this study is to evaluate the efficacy, safety, and tolerability of elecoglipron and dapagliflozin in combination, compared with elecoglipron alone and dapagliflozin alone, in adults with type 2 diabetes mellitus (T2DM) inadequately managed with lifestyle management alone or treated with other background glucose-lowering medication."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Type 2 Diabetes Mellitus"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE3"
+     ],
+     "enrollmentInfo": {
+      "count": 2000
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "Elecoglipron"
+      },
+      {
+       "type": "DRUG",
+       "name": "Dapagliflozin"
+      },
+      {
+       "type": "DRUG",
+       "name": "Elecoglipron-matched placebo"
+      },
+      {
+       "type": "DRUG",
+       "name": "Dapagliflozin-matched placebo"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years"
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Huntsville",
+       "state": "Alabama",
+       "zip": "35801",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 34.7304,
+        "lon": -86.58594
+       }
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Sheffield",
+       "state": "Alabama",
+       "zip": "35660",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 34.76509,
+        "lon": -87.69864
+       }
+      },
+      {
+       "facility": "Research Site",
+       "status": "RECRUITING",
+       "city": "Chicago",
+       "state": "Illinois",
+       "zip": "60640",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 41.85003,
+        "lon": -87.65005
+       }
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Skokie",
+       "state": "Illinois",
+       "zip": "60077",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 42.03336,
+        "lon": -87.73339
+       }
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Evansville",
+       "state": "Indiana",
+       "zip": "47714",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 37.97476,
+        "lon": -87.55585
+       }
+      },
+      {
+       "facility": "Research Site",
+       "status": "RECRUITING",
+       "city": "Troy",
+       "state": "Michigan",
+       "zip": "48098",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 42.60559,
+        "lon": -83.14993
+       }
+      },
+      {
+       "facility": "Research Site",
+       "status": "NOT_YET_RECRUITING",
+       "city": "Beachwood",
+       "state": "Ohio",
+       "zip": "44122",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 41.4645,
+        "lon": -81.50873
+       }
+      },
+      {
+       "facility": "Research Site",
+       "status": "RECRUITING",
+       "city": "Maumee",
+       "state": "Ohio",
+       "zip": "43537",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 41.56283,
+        "lon": -83.65382
+       }
+      },
+      {
+       "facility": "Research Site",
+       "status": "RECRUITING",
+       "city": "Kingsport",
+       "state": "Tennessee",
+       "zip": "37660",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 36.54843,
+        "lon": -82.56182
+       }
+      },
+      {
+       "facility": "Research Site",
+       "status": "RECRUITING",
+       "city": "Nashville",
+       "state": "Tennessee",
+       "zip": "37203",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 36.16589,
+        "lon": -86.78444
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT05390892",
+     "briefTitle": "PREvention of CardIovascular and DiabEtic kidNey Disease in Type 2 Diabetes",
+     "acronym": "PRECIDENTD"
+    },
+    "statusModule": {
+     "overallStatus": "RECRUITING",
+     "startDateStruct": {
+      "date": "2022-09-26"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2029-03-01"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2026-04-13"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Brigham and Women's Hospital"
+     }
+    },
+    "descriptionModule": {
+     "briefSummary": "PRECIDENTD is a randomized, open label, pragmatic clinical trial designed to compare rates of the total number of cardiovascular, kidney, and death events among two alternative treatments for patients with type 2 diabetes (T2D) and either established atherosclerotic cardiovascular disease (ASCVD) or at high risk for ASCVD. To accomplish this objective, we will randomly assign 6,000 patients with established T2D and ASCVD or high-risk for ASCVD in a 1:1 allocation to sodium-glucose cotransporter-2 inhibitor (SGLT2i) or glucagon-like peptide-1 receptor agonists (GLP-1RA). Participants will be followed for the occurrence of the trial primary endpoint of the total (first and recurrent) number of episodes of myocardial infarction (MI), stroke, arterial revascularization, hospitalization for heart failure, development of end-stage kidney disease, kidney transplantation, and mortality, counting all events from randomization until end of study."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Type2Diabetes",
+      "ASCVD"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE4"
+     ],
+     "enrollmentInfo": {
+      "count": 6000
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "SGLT2 inhibitor"
+      },
+      {
+       "type": "DRUG",
+       "name": "GLP-1 receptor agonist"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "40 Years",
+     "maximumAge": "80 Years"
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "facility": "University of Illinois Chicago",
+       "status": "RECRUITING",
+       "city": "Chicago",
+       "state": "Illinois",
+       "zip": "60612",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 41.85003,
+        "lon": -87.65005
+       }
+      },
+      {
+       "facility": "Rush University Medical Center",
+       "status": "RECRUITING",
+       "city": "Hinsdale",
+       "state": "Illinois",
+       "zip": "60521",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 41.80086,
+        "lon": -87.93701
+       }
+      },
+      {
+       "facility": "University of Iowa",
+       "status": "RECRUITING",
+       "city": "Iowa City",
+       "state": "Iowa",
+       "zip": "52242",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 41.66113,
+        "lon": -91.53017
+       }
+      },
+      {
+       "facility": "University of Michigan",
+       "status": "RECRUITING",
+       "city": "Ann Arbor",
+       "state": "Michigan",
+       "zip": "48109",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 42.27756,
+        "lon": -83.74088
+       }
+      },
+      {
+       "facility": "Essentia Health",
+       "status": "RECRUITING",
+       "city": "Duluth",
+       "state": "Minnesota",
+       "zip": "55805",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 46.78327,
+        "lon": -92.10658
+       }
+      },
+      {
+       "facility": "University of Minnesota",
+       "status": "RECRUITING",
+       "city": "Minneapolis",
+       "state": "Minnesota",
+       "zip": "55455",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 44.97997,
+        "lon": -93.26384
+       }
+      },
+      {
+       "facility": "University of Missouri-Columbia",
+       "status": "RECRUITING",
+       "city": "Columbia",
+       "state": "Missouri",
+       "zip": "65212",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 38.95171,
+        "lon": -92.33407
+       }
+      },
+      {
+       "facility": "Wooster Heart Group",
+       "status": "RECRUITING",
+       "city": "Wooster",
+       "state": "Ohio",
+       "zip": "44691",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 40.80517,
+        "lon": -81.93646
+       }
+      },
+      {
+       "facility": "Vanderbilt University Medical Center",
+       "status": "RECRUITING",
+       "city": "Nashville",
+       "state": "Tennessee",
+       "zip": "37232",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 36.16589,
+        "lon": -86.78444
+       }
+      },
+      {
+       "facility": "Medical College of Wisconsin",
+       "status": "RECRUITING",
+       "city": "Milwaukee",
+       "state": "Wisconsin",
+       "zip": "53226",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 43.0389,
+        "lon": -87.90647
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "protocolSection": {
+    "identificationModule": {
+     "nctId": "NCT07527650",
+     "briefTitle": "Study to Evaluate HM15275 in Subjects With Type 2 Diabetes Mellitus"
+    },
+    "statusModule": {
+     "overallStatus": "RECRUITING",
+     "startDateStruct": {
+      "date": "2026-05-18"
+     },
+     "primaryCompletionDateStruct": {
+      "date": "2027-10"
+     },
+     "lastUpdatePostDateStruct": {
+      "date": "2026-10-19"
+     }
+    },
+    "sponsorCollaboratorsModule": {
+     "leadSponsor": {
+      "name": "Hanmi Pharmaceutical Company Limited"
+     }
+    },
+    "descriptionModule": {
+     "briefSummary": "This study is a Phase 2 clinical trial to evaluate the efficacy, safety, and tolerability of HM15275 in subjects with type 2 diabetes mellitus over 36 weeks."
+    },
+    "conditionsModule": {
+     "conditions": [
+      "Type 2 Diabetes Mellitus",
+      "T2DM"
+     ]
+    },
+    "designModule": {
+     "studyType": "INTERVENTIONAL",
+     "phases": [
+      "PHASE2"
+     ],
+     "enrollmentInfo": {
+      "count": 180
+     }
+    },
+    "armsInterventionsModule": {
+     "interventions": [
+      {
+       "type": "DRUG",
+       "name": "HM15275"
+      },
+      {
+       "type": "DRUG",
+       "name": "Placebo of HM15275"
+      }
+     ]
+    },
+    "eligibilityModule": {
+     "healthyVolunteers": false,
+     "sex": "ALL",
+     "minimumAge": "18 Years",
+     "maximumAge": "75 Years"
+    },
+    "contactsLocationsModule": {
+     "locations": [
+      {
+       "facility": "K2 Medical Research The Villages LLC",
+       "status": "RECRUITING",
+       "city": "The Villages",
+       "state": "Florida",
+       "zip": "32159",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 28.93408,
+        "lon": -81.95994
+       }
+      },
+      {
+       "facility": "Centricity Research IRT - DBA IACT Health Columbus Piedmont",
+       "status": "RECRUITING",
+       "city": "Columbus",
+       "state": "Georgia",
+       "zip": "31904",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 32.46098,
+        "lon": -84.98771
+       }
+      },
+      {
+       "facility": "Charter Research - Chicago",
+       "status": "RECRUITING",
+       "city": "Chicago",
+       "state": "Illinois",
+       "zip": "60618",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 41.85003,
+        "lon": -87.65005
+       }
+      },
+      {
+       "facility": "The South Bend Clinic",
+       "status": "RECRUITING",
+       "city": "South Bend",
+       "state": "Indiana",
+       "zip": "46617",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 41.68338,
+        "lon": -86.25001
+       }
+      },
+      {
+       "facility": "Jefferson City Medical Center",
+       "status": "RECRUITING",
+       "city": "Jefferson City",
+       "state": "Missouri",
+       "zip": "65109",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 38.5767,
+        "lon": -92.17352
+       }
+      },
+      {
+       "facility": "Clay Platte Family Medicine",
+       "status": "RECRUITING",
+       "city": "Kansas City",
+       "state": "Missouri",
+       "zip": "64151",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 39.09973,
+        "lon": -94.57857
+       }
+      },
+      {
+       "facility": "Methodist Physicians Clinic",
+       "status": "RECRUITING",
+       "city": "Fremont",
+       "state": "Nebraska",
+       "zip": "68025",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 41.43333,
+        "lon": -96.49808
+       }
+      },
+      {
+       "facility": "Lucas Research, Inc.",
+       "status": "RECRUITING",
+       "city": "Morehead City",
+       "state": "North Carolina",
+       "zip": "28557",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 34.72294,
+        "lon": -76.72604
+       }
+      },
+      {
+       "facility": "Centricity Research Columbus",
+       "status": "RECRUITING",
+       "city": "Columbus",
+       "state": "Ohio",
+       "zip": "43213",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 39.96118,
+        "lon": -82.99879
+       }
+      },
+      {
+       "facility": "Manassas Clinical Research Center",
+       "status": "RECRUITING",
+       "city": "Manassas",
+       "state": "Virginia",
+       "zip": "20110",
+       "country": "United States",
+       "geoPoint": {
+        "lat": 38.75095,
+        "lon": -77.47527
+       }
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "nextPageToken": "ZVNj7o2Elu8o3lpyRc3zv7LumpOQJJxqZfWt2PEW"
+}

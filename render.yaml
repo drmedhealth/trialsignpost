@@ -1,0 +1,88 @@
+# Render Blueprint: deploys TrialSignpost as a free Static Site.
+# https://render.com/docs/blueprint-spec
+#
+# TrialSignpost is a static export (Next.js `output: "export"` -> ./out). Each page is emitted as
+# <route>.html; the rewrites below serve them at clean URLs. Next.js also emits 404.html, which
+# Render serves for unknown paths.
+services:
+  - type: web
+    name: trialsignpost
+    runtime: static
+    buildCommand: npm ci && npm run build
+    staticPublishPath: ./out
+    pullRequestPreviewsEnabled: true
+    domains:
+      - trialsignpost.com
+      - www.trialsignpost.com
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      # Public URL for canonical/OpenGraph/sitemap links. A production build never uses localhost.
+      - key: NEXT_PUBLIC_SITE_URL
+        value: https://trialsignpost.com
+    routes:
+      - { type: rewrite, source: /search, destination: /search.html }
+      - { type: rewrite, source: /trial, destination: /trial.html }
+      - { type: rewrite, source: /compare, destination: /compare.html }
+      - { type: rewrite, source: /saved, destination: /saved.html }
+      - { type: rewrite, source: /doctor, destination: /doctor.html }
+      - { type: rewrite, source: /learn, destination: /learn.html }
+      - { type: rewrite, source: /settings, destination: /settings.html }
+      - { type: rewrite, source: /privacy, destination: /privacy.html }
+      - { type: rewrite, source: /terms, destination: /terms.html }
+      - { type: rewrite, source: /support, destination: /support.html }
+    headers:
+      # Security headers --------------------------------------------------------------------------
+      - path: /*
+        name: Content-Security-Policy
+        # connect-src lists every host the browser may call:
+        # - clinicaltrials.gov: the official API v2 (and its condition-suggest endpoint)
+        # - nominatim.openstreetmap.org: one geocode per search for a typed city/ZIP
+        # - tiles.openfreemap.org: map style, vector tiles, fonts and sprites
+        # - the four BYOK AI providers (only used when the person adds a key)
+        # 'unsafe-inline' is required for the inline bootstrap scripts of a static Next.js export
+        # and the theme script. MapLibre runs its worker from /vendor (same origin) and decodes
+        # images through blob: URLs.
+        value: >-
+          default-src 'self';
+          script-src 'self' 'unsafe-inline';
+          style-src 'self' 'unsafe-inline';
+          img-src 'self' data: blob: https://tiles.openfreemap.org;
+          font-src 'self';
+          connect-src 'self' https://clinicaltrials.gov https://nominatim.openstreetmap.org https://tiles.openfreemap.org https://api.anthropic.com https://api.openai.com https://generativelanguage.googleapis.com https://openrouter.ai;
+          worker-src 'self' blob:;
+          child-src 'self' blob:;
+          object-src 'none';
+          base-uri 'self';
+          form-action 'self';
+          frame-ancestors 'none';
+          upgrade-insecure-requests
+      - path: /*
+        name: X-Frame-Options
+        value: DENY
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /*
+        name: Permissions-Policy
+        # Geolocation is allowed for this origin only ("Use my location", asked with consent).
+        value: camera=(), microphone=(), geolocation=(self), payment=(), usb=(), interest-cohort=()
+      - path: /*
+        name: Strict-Transport-Security
+        value: max-age=63072000; includeSubDomains
+      - path: /*
+        name: Cross-Origin-Opener-Policy
+        value: same-origin
+      # Caching -----------------------------------------------------------------------------------
+      - path: /_next/static/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable
+      - path: /vendor/*
+        name: Cache-Control
+        value: public, max-age=86400
+      - path: /manifest.webmanifest
+        name: Content-Type
+        value: application/manifest+json

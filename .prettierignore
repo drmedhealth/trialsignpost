@@ -1,0 +1,10 @@
+.next
+out
+node_modules
+coverage
+playwright-report
+test-results
+package-lock.json
+public/vendor
+src/lib/ctgov/fixtures/*.json
+e2e/fixtures/*.json
