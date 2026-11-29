@@ -54,3 +54,6 @@ next-env.d.ts
 .vscode/*
 !.vscode/extensions.json
 .idea
+
+# Claude Code local settings
+/.claude/
